@@ -1,13 +1,13 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "Slobot67",
+    "username": "Bobby Bobberson",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "emberfallsmp.play.dawn.gg",
-    "port": 25786,
+    "ip": "Emberfallen.aternos.me",
+    "port": 24557,
     "version": "26.3",
     "try-creative": false
   },
