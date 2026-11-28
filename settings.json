@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "emberfall.play.hosting",
-    "port": 25711,
+    "ip": "emberfallsmp.play.dawn.gg",
+    "port": ,
     "version": "26.3",
     "try-creative": false
   },
