@@ -6,7 +6,7 @@
     "type": "offline"
   },
   "server": {
-    "ip": "Emberfallen.aternos.me",
+    "ip": "Emberfallen.aternos.me:24557",
     "port": 24557,
     "version": "26.3",
     "try-creative": false
