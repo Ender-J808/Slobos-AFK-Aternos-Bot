@@ -7,7 +7,7 @@
   },
   "server": {
     "ip": "emberfall.play.hosting",
-    "port": 11629,
+    "port": 25711,
     "version": "26.3",
     "try-creative": false
   },
